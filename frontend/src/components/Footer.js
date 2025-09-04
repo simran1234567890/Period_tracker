@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const Footer = () => {
     return (
@@ -6,8 +7,8 @@ const Footer = () => {
             <div className="container footer-content">
                 <p>&copy; {new Date().getFullYear()} MyRhythm. All rights reserved.</p>
                 <div className="footer-links">
-                    <a href="#">Privacy Policy</a>
-                    <a href="#">Terms of Service</a>
+                    <Link to="/privacy-policy">Privacy Policy</Link>
+                    <Link to="/terms-and-conditions">Terms & Conditions</Link>
                     <a href="#">Contact Us</a>
                 </div>
             </div>

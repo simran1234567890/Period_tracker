@@ -9,7 +9,6 @@ const LoginPage = () => {
         event.preventDefault();
         // In a real application, you would perform authentication here (e.g., API call)
         // If login is successful, navigate to the dashboard
-        console.log("Simulating login and navigating to dashboard...");
         navigate('/dashboard');
     };
 

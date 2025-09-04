@@ -1,13 +1,21 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 
 const RegisterPage2 = () => {
+    const navigate = useNavigate();
+
+    const handleSubmit = (event) => {
+        event.preventDefault();
+        // Registration logic here
+        navigate('/dashboard');
+    };
+
     return (
         <div className="registration-page-container">
             <div className="registration-form-container">
                 <h2>Tell Us About Your Cycle</h2>
                 <p>This helps us provide accurate predictions and personalized insights.</p>
-                <form>
+                <form onSubmit={handleSubmit}>
                     <div className="input-group">
                         <label htmlFor="last-period-date">When did your last period start?</label>
                         <input type="date" id="last-period-date" name="lastPeriodDate" required />

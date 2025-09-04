@@ -1,15 +1,18 @@
 import React from 'react';
 import Header from './Header';
 import Hero from './Hero';
-import Features from './Features';
+import FeaturesStrip from './FeaturesStrip';
 import Footer from './Footer';
+import '../styles/landing.css'; // Only import landing-specific styles
 
 const LandingPage = () => {
     return (
-        <div>
+        <div className="landing-page">
             <Header />
-            <Hero />
-            <Features />
+            <main className="landing-page__main">
+                <Hero />
+                <FeaturesStrip />
+            </main>
             <Footer />
         </div>
     );
