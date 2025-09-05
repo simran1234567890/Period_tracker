@@ -1,4 +1,4 @@
-# CycleCare – Period & Wellness Tracker
+# MyRhythm – Period & Wellness Tracker
 
 A modern, friendly web app to track menstrual cycles, moods, symptoms, and daily wellbeing. It provides a beautiful dashboard, daily tips and affirmations (powered by Gemini), and an optional chatbot for supportive guidance.
 
